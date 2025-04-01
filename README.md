@@ -1,19 +1,43 @@
 # 🧠 Awesome cognitive threat intelligence
 
+Everyone in the industry knows that information security is not just about cyber security. Information security also requires physical security: if you don't put a lock on your server room door, anyone can just walk right in. But there's also a requirement for cognitive (or psychological) security: the confidentiality, integrity, and availability of information can be affected by attacks against human cognition, such as social engineering and influence operations, among others.
+
+Moreover, in the same way that physical and cyber security have raisons d'être outside the [CIA](https://en.wikipedia.org/wiki/Information_security#CIA_triad) of information, so too does cognitive security. These three dimensions can also be used in tandem by threat actors: for example, a cognitive vulnerability may be exploited to gain access to a computer system (aka social engineering) or a cyber attack may be used to cause physical damage to an asset (aka "physical effects", see: Stuxnet).
+
+Cognitive threat intelligence is analogous to [cyber threat intelligence](https://en.wikipedia.org/wiki/Cyber_threat_intelligence) and related concepts in physical security like [threat assessment](https://en.wikipedia.org/wiki/Threat_assessment) and [protective intelligence](https://en.wikipedia.org/wiki/Protective_intelligence) (that might as well be lumped together under the heading of physical threat intelligence).
+
 ## Contents
 
-1. [General](#general)
-2. [Concepts and definitions](#concepts-and-definitions)
-3. [Threat actors](#threat-actors)
+1. [Resources](#resources)
+  a. [Techniques](#techniques)
+  b. [Tools](#tools)
+2. [General](#general)
+3. [Concepts and definitions](#concepts-and-definitions)
+4. [Threat actors](#threat-actors)
+
+## Resources
+
+Resources to help with investigating and countering cognitive threats.
+
+### Techniques
+- https://www.skopenow.com/news/navigating-false-information-during-osint?
+- https://www.osintcombine.com/post/investigating-spam-and-clickbait-networks
+- GIJN: https://gijn.org/stories/guide-investigating-digital-ad-libraries/
+- Digital Investigations (Substack): https://digitalinvestigations.substack.com/p/a-guide-to-investigating-digital
+
+### Tools
+- Information Laundromat: https://informationlaundromat.com/
+- https://chromewebstore.google.com/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe
+- https://openmeasures.io/
+- https://github.com/lknik/infoop-exposure-matrix
+- https://dad-cdm.org/
+  - https://github.com/DAD-CDM
 
 ## General
 
-- Information Laundromat: https://informationlaundromat.com/
 - Binding Hook: https://bindinghook.com/articles-binding-edge/the-mechanisms-of-cyber-enabled-information-campaigning/
 - Binding Hook: https://bindinghook.com/articles-hooked-on-trends/the-rise-of-deepfakes-beyond-social-media/
 - FDD: https://www.fdd.org/analysis/2024/06/28/cognitive-combat/
-- GIJN: https://gijn.org/stories/guide-investigating-digital-ad-libraries/
-- Digital Investigations (Substack): https://digitalinvestigations.substack.com/p/a-guide-to-investigating-digital
 - ISD: https://www.isdglobal.org/isd-publications/hoodwinked-coordinated-inauthentic-behaviour-on-facebook/
 - Grey Dynamics: https://greydynamics.com/information-operations-israels-digital-siege-in-the-gaza-conflict/
 - Grey Dynamics: https://greydynamics.com/fake-news-misinformation-vs-disinformation/
@@ -69,8 +93,6 @@
 - https://www.inss.org.il/wp-content/uploads/2020/03/Cyber4.1ENG_e-5-22.pdf
 - https://www.972mag.com/jewish-chronicle-elon-perry-netanyahu-intelligence/
 - https://www.bugeyedandshameless.com/p/so-youve-become-a-russian-asset
-- https://www.skopenow.com/news/navigating-false-information-during-osint?
-- https://www.osintcombine.com/post/investigating-spam-and-clickbait-networks
 - https://www.propublica.org/article/facebook-instagram-meta-deceptive-political-ads-election
 - https://archive.is/udTHj
 - https://archive.is/5ISa0
@@ -94,7 +116,6 @@
 - https://euvsdisinfo.eu/
 - https://www.osintcombine.com/post/investigating-disinformation-online-using-osint
 - https://www.eeas.europa.eu/sites/default/files/documents/2024/EEAS-DataTeam-OsintGuidelines-04-Digital.pdf
-- https://openmeasures.io/
 - https://crestresearch.ac.uk/comment/osint-vs-disinformation-the-information-threats-arms-race/
 - https://www.tandfonline.com/doi/full/10.1080/21582041.2019.1569714
 - https://www.sciencedirect.com/science/article/abs/pii/S1051200423000787
@@ -104,8 +125,6 @@
 - https://crestresearch.ac.uk/categories/ideology/
 - https://crestresearch.ac.uk/categories/disinformation/
 - https://www.dni.gov/files/documents/FOIA/DF-2022-00242-The-Games-They-Play-Russian-Strategic-Political-Deceptions.pdf
-- https://dad-cdm.org/
-  - https://github.com/DAD-CDM
 - https://www.fdd.org/analysis/op_eds/2024/04/30/navigating-the-nexus-between-cyber-operations-and-influence-operations/
 - https://media.defcon.org/DEF%20CON%2032/DEF%20CON%2032%20presentations/DEF%20CON%2032%20-%20Tom%20Cross%20Greg%20Conti%20-%20Deception%20%26%20Counter%20Deception%20-%20Defending%20Yourself%20in%20a%20World%20Full%20of%20Lies.pdf
 - https://www.fdd.org/analysis/2024/09/05/fdd-identifies-19-websites-as-part-of-an-iranian-global-influence-operation/
@@ -144,7 +163,6 @@
 - https://www.memeticwarfare.io/p/this-is-my-influence-operation-there
 - https://hoaxy.osome.iu.edu/
 - https://www.disinfo.eu/publications/how-to-detect-and-analyse-identity-based-disinformation-fimi/
-- https://chromewebstore.google.com/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe
 - https://www.sgdsn.gouv.fr/files/files/Publications/20230719_NP_VIGINUM_RAPPORT-CAMPAGNE-RRN_EN.pdf
 
 ## Concepts and definitions
