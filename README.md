@@ -24,6 +24,7 @@ Resources to help with investigating and countering cognitive threats.
 - https://www.osintcombine.com/post/investigating-spam-and-clickbait-networks
 - GIJN: https://gijn.org/stories/guide-investigating-digital-ad-libraries/
 - Digital Investigations (Substack): https://digitalinvestigations.substack.com/p/a-guide-to-investigating-digital
+- OSINT Combine [Inauthentic Content Analysis Map](https://www.osintcombine.com/free-osint-tools/inauthentic-content-analysis-map)
 
 ### Tools
 - Information Laundromat: https://informationlaundromat.com/
