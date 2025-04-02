@@ -4,7 +4,7 @@ Everyone in the industry knows that information security is not just about cyber
 
 Moreover, in the same way that physical and cyber security have raisons d'être outside the [CIA](https://en.wikipedia.org/wiki/Information_security#CIA_triad) of information, so too does cognitive security. These three dimensions can also be used in tandem by threat actors: for example, a cognitive vulnerability may be exploited to gain access to a computer system (aka social engineering) or a cyber attack may be used to cause physical damage to an asset (aka "physical effects", see: Stuxnet).
 
-Cognitive threat intelligence is analogous to [cyber threat intelligence](https://en.wikipedia.org/wiki/Cyber_threat_intelligence) and related concepts in physical security like [threat assessment](https://en.wikipedia.org/wiki/Threat_assessment) and [protective intelligence](https://en.wikipedia.org/wiki/Protective_intelligence) (that might as well be lumped together under the heading of physical threat intelligence).
+Cognitive threat intelligence is analogous to [cyber threat intelligence](https://en.wikipedia.org/wiki/Cyber_threat_intelligence) and related concepts in physical security like [threat assessment](https://en.wikipedia.org/wiki/Threat_assessment), [protective intelligence](https://en.wikipedia.org/wiki/Protective_intelligence), and [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness) (that might as well be lumped together under the heading of physical threat intelligence).
 
 ## Contents
 
