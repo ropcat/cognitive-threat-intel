@@ -165,6 +165,9 @@ Resources to help with investigating and countering cognitive threats.
 - https://hoaxy.osome.iu.edu/
 - https://www.disinfo.eu/publications/how-to-detect-and-analyse-identity-based-disinformation-fimi/
 - https://www.sgdsn.gouv.fr/files/files/Publications/20230719_NP_VIGINUM_RAPPORT-CAMPAGNE-RRN_EN.pdf
+- https://euvsdisinfo.eu
+- https://fimi-isac.org/index.html
+- https://www.eeas.europa.eu/eeas/information-integrity-and-countering-foreign-information-manipulation-interference-fimi_en
 
 ## Concepts and definitions
 
