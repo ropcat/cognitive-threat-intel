@@ -169,6 +169,7 @@ Resources to help with investigating and countering cognitive threats.
 - https://fimi-isac.org/index.html
 - https://www.eeas.europa.eu/eeas/information-integrity-and-countering-foreign-information-manipulation-interference-fimi_en
 - https://www.bellingcat.com/resources/2024/01/09/using-the-wayback-machine-and-google-analytics-to-uncover-disinformation-networks/
+- https://media.ccc.de/v/hackerhotel-2024-146-osint-how-ai-fuels-disinformation
 
 ## Concepts and definitions
 
