@@ -171,6 +171,9 @@ Resources to help with investigating and countering cognitive threats.
 - https://www.bellingcat.com/resources/2024/01/09/using-the-wayback-machine-and-google-analytics-to-uncover-disinformation-networks/
 - https://media.ccc.de/v/hackerhotel-2024-146-osint-how-ai-fuels-disinformation
 - https://techagainstterrorism.org/terrorist-content-analytics-platform
+- https://dfrlab.org/2024/10/23/dfrlab-launches-fiat-2024/
+- https://buttondown.com/thehypothesis/archive/how-a-science-fiction-obsession-led-me-to/
+- https://datajournalism.com/read/handbook/verification-3/investigating-disinformation-and-media-manipulation/investigating-disinformation
 
 ## Concepts and definitions
 
