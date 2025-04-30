@@ -174,6 +174,7 @@ Resources to help with investigating and countering cognitive threats.
 - https://dfrlab.org/2024/10/23/dfrlab-launches-fiat-2024/
 - https://buttondown.com/thehypothesis/archive/how-a-science-fiction-obsession-led-me-to/
 - https://datajournalism.com/read/handbook/verification-3/investigating-disinformation-and-media-manipulation/investigating-disinformation
+- https://www.youtube.com/watch?v=jQKEYyVB8Pk
 
 ## Concepts and definitions
 
