@@ -175,6 +175,13 @@ Resources to help with investigating and countering cognitive threats.
 - https://buttondown.com/thehypothesis/archive/how-a-science-fiction-obsession-led-me-to/
 - https://datajournalism.com/read/handbook/verification-3/investigating-disinformation-and-media-manipulation/investigating-disinformation
 - https://www.youtube.com/watch?v=jQKEYyVB8Pk
+- https://www.memeticwarfare.io/p/meming-well-is-the-best-revenge
+- https://www.memeticwarfare.io/p/a-threat-actor-that-can-do-both
+- https://content.iranintl.com/en/investigates/covert-ties-between-iran-and-the-international-crisis-group/index.html
+- https://www.semafor.com/article/09/25/2023/inside-irans-influence-operation
+- https://content.iranintl.com/en/investigates/inside-tehran-softwar/index.html
+- https://youtube.com/watch?v=D-FVjonlGOY
+- https://www.wired.com/story/an-acclaimed-book-about-digital-manipulation-was-actually-written-by-ai/
 
 ## Concepts and definitions
 
